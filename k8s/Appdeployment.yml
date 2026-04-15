@@ -20,3 +20,5 @@ spec:
         env:
         - name: REDIS_HOST
           value: "redis"
+        - name: PORT
+          value: "5000"   # ✅ ADD THIS
